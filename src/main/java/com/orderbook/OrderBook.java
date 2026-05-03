@@ -23,8 +23,8 @@ public class OrderBook {
 
 
     public void dump() {
-        log.info("OrderBook dump");
 
+        log.info("-----------BUY ORDERS---------------");
         buyOrders.forEach((price, order) -> {
             log.info("price: {}, qty: {}", price, order.qty);
         });

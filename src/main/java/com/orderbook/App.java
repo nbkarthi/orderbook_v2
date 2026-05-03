@@ -26,6 +26,7 @@ public class App {
         matchingEngine.sell(new Order(1,"BTC",new BigDecimal(75001),new BigDecimal(1)));
         matchingEngine.buy(new Order(1,"BTC",new BigDecimal(75006),new BigDecimal(1)));
 
+        matchingEngine.sell(new Order(1,"BTC",new BigDecimal(75001),new BigDecimal(5)));
         orderBook.dump();
 
     }
